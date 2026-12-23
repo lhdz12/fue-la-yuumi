@@ -30,9 +30,11 @@ Puedes leer cada notebook aquí mismo, en GitHub, con sus resultados y gráficas
    RIOT_API_KEY=tu-clave
    ```
 
-3. Abre la notebook y ejecútala completa. La primera vez tarda unos minutos, porque descarga las partidas.
+3. Abre la notebook y, en la sección A.1, pon la cuenta en `YO` y cambia `YA_GRABE` a `True`. Para revisar mis números, usa `xLamirie#LAN`; también puedes poner la tuya.
 
-Los números pueden cambiar un poco si la cuenta ha jugado más partidas desde que se publicó. Para probarlo con tu cuenta, cambia `YO` en la sección A.1; el análisis solo cuenta partidas de reclutamiento como ADC en LAN, NA, BR o LAS.
+4. Ejecútala completa. La primera vez tarda unos minutos, porque descarga las partidas.
+
+Los números pueden cambiar un poco si la cuenta ha jugado más partidas desde que se publicó. El análisis solo cuenta partidas de reclutamiento como ADC en LAN, NA, BR o LAS.
 
 Los datos crudos no están en el repo porque incluyen información de otros jugadores.
 
