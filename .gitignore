@@ -14,3 +14,6 @@ partidas.csv
 
 # Notas personales
 future_ideas.txt
+
+# Gráficas para los videos: las genera cada notebook
+graficas/
