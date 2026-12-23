@@ -1,0 +1,16 @@
+# Clave de la API de Riot: nunca se sube
+.env
+
+# Entorno de Python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Datos crudos de Riot: pesan mucho y traen los datos de otros jugadores.
+# Cada notebook los vuelve a descargar.
+partidas/
+lineas/
+partidas.csv
+
+# Notas personales
+future_ideas.txt
