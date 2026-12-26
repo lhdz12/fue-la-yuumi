@@ -10,6 +10,7 @@ Aquí están las notebooks detrás de los videos de TikTok [@fuelayuumi](https:/
 |---|---|---|
 | [culpa_70_30](culpa_70_30.ipynb) | Cuando perdemos, ¿el 70 % de la culpa es del equipo y el 30 % mía, la ADC? | **Se rechaza el 70/30.** Mi parte es del 18.2 % (IC 95 %: 13.7 a 22.6) en 41 derrotas. |
 | [signos_de_pregunta](signos_de_pregunta.ipynb) | ¿Quién manda más "?", mi support o yo? | **Yo.** 256 contra 0 en 42 partidas juntos: 5.4 por cada 30 minutos (IC 95 %: 4.3 a 6.6). |
+| [mapa_muertes](mapa_muertes.ipynb) | ¿En qué parte del mapa me muero siempre? | **En mi propio lado del carril de abajo.** Ahí ocurre el 35.7 % de mis 454 muertes (IC 95 %: 31.2 a 40.2). |
 
 ### ¿De quién es la culpa? (70/30)
 
@@ -24,6 +25,17 @@ Comparo mis pings de "?" con los de Mastblue, mi support (siempre Yuumi), en las
 - **Mi récord:** 20 "?" en una derrota de 51 minutos con Miss Fortune.
 
 Un "?" también puede ser un aviso legítimo de que falta un rival. Esto mide quién manda más, no quién es más tóxico.
+
+### ¿Dónde me muero siempre?
+
+Ubico en el mapa mis 454 muertes en 81 partidas como ADC, divididas en diez zonas que se fijaron antes de ver el resultado.
+
+- **Fallé mi predicción:** aposté por el lado rival del carril de abajo, que quedó en segundo lugar con 18.3 %.
+- **También es donde paso más tiempo:** 36.9 % de la partida, así que muero ahí más o menos lo que toca. Donde muero más de la cuenta es en mi propia jungla (1.8 veces lo que corresponde al tiempo que paso ahí) y en el lado rival del carril (1.4 veces).
+- **Al ADC rival le pasa menos:** solo el 25.4 % de sus muertes ocurre en su lado del carril.
+- **¿Fue la Yuumi?** No se nota: 35.2 % con ella y 36.1 % sin ella.
+
+El mapa muestra dónde muero, no por qué. La notebook también incluye dónde consigo mis kills y a qué minuto termino mis objetos.
 
 ## ¿No me crees?
 
@@ -43,11 +55,11 @@ Puedes leer cada notebook aquí mismo, en GitHub, con sus resultados y gráficas
    RIOT_API_KEY=tu-clave
    ```
 
-3. Empieza por `culpa_70_30.ipynb`, que descarga las partidas. En la sección A.1, pon la cuenta en `YO` y cambia `YA_GRABE` a `True`. Para revisar mis números, usa `xLamirie#LAN`; también puedes poner la tuya.
+3. Empieza por `culpa_70_30.ipynb`, que descarga las partidas y sus líneas de tiempo. En la sección A.1, pon la cuenta en `YO` y cambia `YA_GRABE` a `True`. Para revisar mis números, usa `xLamirie#LAN`; también puedes poner la tuya.
 
 4. Ejecútala completa. La primera vez tarda unos minutos.
 
-5. Ya con las partidas descargadas, ejecuta `signos_de_pregunta.ipynb`. No necesita la clave y ya trae puestas las cuentas; si usas la tuya, cambia `YO`, `DUO` y `PREDICCION`.
+5. Ya con las partidas descargadas, ejecuta las demás en el orden que quieras. No necesitan la clave y ya traen puesta mi cuenta. Para usar la tuya, cambia `YO` y `PREDICCION` en la sección A.1 (y `DUO` en `signos_de_pregunta.ipynb`). Los textos de conclusiones describen mis partidas y no se actualizan solos.
 
 Los números pueden cambiar un poco si la cuenta ha jugado más partidas desde que se publicó. Los análisis solo cuentan partidas de reclutamiento como ADC en LAN, NA, BR o LAS.
 
